@@ -43,3 +43,25 @@ The preprocessing steps include:
 *   **Precision:** The ratio of correctly predicted positive observations to the total predicted positive observations. High precision relates to a low false positive rate.
 *   **Recall:** The ratio of correctly predicted positive observations to all observations. High recall relates to a low false negative rate.
 *   **F1 Score:** The weighted average of Precision and Recall. It tries to find the balance between precision and recall, often used when class distribution is uneven.
+
+## Results
+
+### Linear Regression Model
+-   **R2 Score:** 0.367
+
+### Classification Models (Predicting RainTomorrow)
+
+#### Logistic Regression:
+-   Precision: 0.732
+-   Recall: 0.540
+-   F1 Score: 0.621
+
+#### K-Nearest Neighbors (KNN):
+-   Precision: 0.690
+-   Recall: 0.529
+-   F1 Score: 0.599
+
+#### Decision Tree:
+-   Precision: 0.657
+-   Recall: 0.525
+-   F1 Score: 0.584
